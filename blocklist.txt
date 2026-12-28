@@ -905,7 +905,6 @@
 80.theartieschaffer.com
 800vpns.com
 81.brudnowski.eu
-815moniquelane.cfd
 81i5s2ct.com
 81xyz.brudnowski.eu
 82e9c19bff95aa1cacf70dda2c7d1a09e3236717.com
@@ -4501,6 +4500,7 @@ cors.x2u.in
 corsproxy.io
 cosmo.info.north-kazakhstan.su.cdn.cloudflare.net
 cosmohacker.space
+counttimes.online
 couplesow.com
 course-faculty91.task4z.dpdns.org
 course-feline74.fukushimastudy.org
@@ -6479,7 +6479,6 @@ dns.us-phoenix-1.oraclecloud.com
 dns.usualposts.xyz
 dns.vaguthu.mv
 dns.vaioswolke.xyz
-dns.valbatos.pro.vn
 dns.valconnect.ru
 dns.vancrafter.click
 dns.vault81.de
@@ -6916,6 +6915,7 @@ doh.nexen.cloud
 doh.nic.lv
 doh.niyawe.de
 doh.ntu.ssooss.win
+doh.nudns.com
 doh.nukys.ca
 doh.oco-lae.my.id
 doh.opzmdns.pp.ua
@@ -6964,7 +6964,6 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
-doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -7341,7 +7340,6 @@ e.cpfrx.info
 e.whittierschool.me
 e0f.cx
 e105l6mnx3.execute-api.eu-west-3.amazonaws.com
-e23a.mooo.com
 e3ac1a31c1e0af5dfb466a96185dcb6857ae9751.com
 e5e8c12377d6919126cc1ba7be0c410e.top
 e5v4.duckdns.org
@@ -7806,7 +7804,6 @@ endis.it.com
 endis.niggersbigballs.xyz
 endis.org
 endis.org.cdn.cloudflare.net
-endis.rest
 endis.ydns.eu
 endiscracker.loseyourip.com
 endlessvibeco.de
@@ -9077,7 +9074,6 @@ genmirror.com
 genscorp.es
 gent4.txtlet.org
 geo.keepsolidcdn.com
-geo.metryislife.bostoncareercounselor.com
 geoanonymousproxies.com
 geocities.ws
 geography.ariela.info
@@ -9088,12 +9084,10 @@ geography.science.studying.campus.chemistry.coosemansla.com
 geography.seminar.campus.engineering.learning.easternstamps.com
 geographytips.org
 geoguessr.lol
-geom.etryislife.bostoncareercounselor.com
 geometry-help.mathtutorials.app
 geometry-lab75.becasuniversitarias.org
 geometry-modulo91.becasuniversitarias.org
 geometry-proof44.mathmatics.ccwu.cc
-geometry.islife.bostoncareercounselor.com
 geometry.math.campus.teacher.writing.lang.hm
 geometrycalculatorhelprvhs.college
 geometryislife.bostoncareercounselor.com
@@ -10370,6 +10364,7 @@ hshdhdjdjdjdkdkgffrkddjdjjsjjdjdshddhehhrdhhdhshsjajsjjahshshsh.lbry.ru
 hshh.org
 hsselite.com
 hsu.plus
+hsy.t767.cn
 hsyun.cloud
 hsyun.io
 ht-123.xyz
@@ -10412,6 +10407,7 @@ httpdns.platform.dbankcloud.cn
 httpdns.platform.dbankcloud.com
 httpdns.pro
 httpdns.push.oppomobile.com
+httpdns.seabank.co.id
 httpdns.volcengineapi.com
 httpdns.yunxindns.com
 httpdns.zhihu.com
@@ -12161,7 +12157,6 @@ leekemx.com
 leeshawn.s3.amazonaws.com
 leeshawn.s3.dualstack.us-east-1.amazonaws.com
 leeshawn.s3.us-east-1.amazonaws.com
-leevpn.help
 leeway.uz
 lefkologicvpn.com
 lefly.cloud
@@ -12848,7 +12843,6 @@ mathisgreataf.s3.amazonaws.com
 mathisgreataf.s3.dualstack.us-east-1.amazonaws.com
 mathisgreataf.s3.us-east-1.amazonaws.com
 mathisl.ife.bostoncareercounselor.com
-mathisli.fe.bostoncareercounselor.com
 mathislif.e.bostoncareercounselor.com
 mathislife.bostoncareercounselor.com
 mathissofun.us.to
@@ -13165,6 +13159,7 @@ mockblock.com
 moct.cloud
 model-digit68.becasuniversitarias.org
 model-stats88.fukushimastudy.org
+moderninspo.icu
 modvix.org
 moeu01.com
 moeu01.top
@@ -13765,6 +13760,7 @@ next.atomix.in
 next.miao.ninja
 nextcloud.d-alahmad.de
 nextjs.larp.ccwu.cc
+nextlink.shop
 nexus-is.onthewifi.com
 nexus.larp.ccwu.cc
 nexushub.mathtutorial.help
@@ -14846,8 +14842,6 @@ planetfree-vpn.com
 planets.is-a.software.cdn.cloudflare.net
 planetvpn-cdn.xyz
 planetvpn-free.net
-planetvpn-rus.com
-planetvpn-rus.net
 planetvpn.app
 planetvpn.cloud
 planetvpn.club
@@ -15408,6 +15402,7 @@ proxytrue.xyz
 proxyts.com
 proxyunblocker.net
 proxyvpn.eu
+proxyvpn.top
 proxyvpnserver.com
 proxyway.com
 proxyweb.com.es
@@ -15428,7 +15423,6 @@ prvd.world
 prxtg.top
 ps1.modr.club
 ps279.org
-psecurly-by-void.bostoncareercounselor.com
 psifa.com
 psiphon.ca
 psiphon3.com
@@ -15453,6 +15447,7 @@ public-dns.yusaku.uk
 public-is-wonderful.publicvm.com
 public-proxies.sharewarecentral.com
 public-rdns.com
+public.deepdns.net
 publicdnsserver.com
 publicproxyserver.net
 pubproxy.com
@@ -15621,7 +15616,6 @@ quench.complex.abrdns.com
 quentaviro.xyz
 query.hdns.io
 query.mobyds.com
-quesosrammerhaha.l5.ca
 questionu.deepee.com
 queue.larp.ccwu.cc
 quic.lol
@@ -15811,6 +15805,7 @@ rate.papillon.cl
 rateavon.je
 ratecuts.us
 rateproxy.com
+ravoapp.com
 rawoprrrrawirpoeiwafazzz.educationlearningcollege.lovestoblog.com
 rawrwoariapwriaw.educationlearningcollege.lovestoblog.com
 rayneau.fr
@@ -16440,7 +16435,6 @@ schoolwork.broomleigh.org
 schooxy.com
 schulhelfer-mathe-deutsch.de
 sci.grasic.info
-scien.ceislife.bostoncareercounselor.com
 scienc.eislife.bostoncareercounselor.com
 science-1023.logan.learningatschool.website
 science-1224.lllogan.website
@@ -16778,7 +16772,6 @@ share.htmlput.com
 shareaha1.com
 sharedproxies.com
 sharejav.com
-sharevpn.org
 shark-china.com
 shark-in-chinaz.com
 shark-pan.f5.si
@@ -17615,6 +17608,7 @@ studypadapp.s3.dualstack.us-east-1.amazonaws.com
 studypadapp.s3.us-east-1.amazonaws.com
 studyready.ryzedns.org
 studyready.zone.id
+studystuff.bostoncareercounselor.com
 studysurf.com
 studysync.co.uk
 studythemes.com
@@ -18290,7 +18284,6 @@ tonvpn.com
 tonys-math-uhidontkno.vercel.app
 tonys-math.vercel.app
 tonysmath.pages.dev
-toocoolforschool.donhoo.com
 toolara.net
 toolcio.com
 tools.development.sanluix.org
@@ -18476,6 +18469,7 @@ truffled.aukak.workers.dev
 truffled.cv
 truffled.lol
 truffled.lol.cdn.cloudflare.net
+truffled.lualol.com
 truffled.pages.dev
 trumpvpn.online
 trunklease.com
@@ -19429,6 +19423,7 @@ vitrual-ideas.tippyturtle.com
 viuapi.com
 vivaspeer.org
 vivid-bison.com
+vividbloomco.com
 vividdarkness.uk
 vkrysk.space
 vladpro.ru
@@ -19839,8 +19834,6 @@ vpnrcmd.com
 vpnreactor.com
 vpnreactor.net
 vpnrice.com
-vpnru.help
-vpnrussia.help
 vpnrussia.ru
 vpns.best
 vpns.help
@@ -19914,7 +19907,6 @@ vps-11cf82ff.vps.ovh.ca
 vps-1a.rokian.net
 vps-1b.rokian.net
 vps-1f675aa1.vps.ovh.us
-vps-3183c6bd.vps.ovh.ca
 vps-33e5a7f3.vps.ovh.us
 vps-d38e82a1.vps.ovh.us
 vps-ovh.pb2004.pl
@@ -20066,7 +20058,6 @@ weariron.com
 wearproxy.com
 weather-doc.com
 weathercloudapp.com
-web-letsvpn.org
 web-proxy.site
 web.adijaya.id
 web.artweb.website.cdn.cloudflare.net
@@ -20243,7 +20234,6 @@ wikipedia-s.easterndns.com
 wikivpn.org
 wiksa.com
 wildcard.cmstarhely.hu
-wildcard.thetravelingtourguide.com
 wildflower-bistro.com
 william.tienda.cdn.cloudflare.net
 willow.sorrelbay.xyz
@@ -20527,7 +20517,6 @@ www.zerogpt.com
 wwwportal.app.dontdrinkthekoolaid.duckdns.org
 wwwportal.dontdrinkthekoolaid.duckdns.org
 wwww-mmmm-1424.easterndns.com
-wwww.o.bostoncareercounselor.com
 wxxs290.com
 wycloudjs.com
 wypa.anointedacres.com
@@ -21144,7 +21133,6 @@ zenithwave.learntoinvest.trade
 zenithx.neverstop.study
 zenkk0cd.info
 zenmate.com
-zenmatevpn.help
 zenovus.space
 zenrows.com
 zenshield.com
