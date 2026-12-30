@@ -36,7 +36,6 @@
 1.hop.sh
 1.hotelne.com
 1.org
-1.petros-m.ir
 1.rdnls.ru
 1.rock-review.ru
 1.solos.gr
@@ -637,6 +636,7 @@
 3aa22b13965a8588910d26b8f12d6cf1dc10f0c3.com
 3b5216f351080d69e9421f5b80e2260294e2f87f.com
 3d7a187615fbbf3385d3a18a71d2bcc1.top
+3dcosas.xyz
 3dns.eu
 3dphototwitch.com
 3e3c.org
@@ -3642,7 +3642,6 @@ bxvpn2.top
 bxvpn5.top
 bydcs.ipv64.net
 byebyedpivpn.help
-byevpn.help
 byewall.com
 byodisthebest.hobbygame.dev
 bypassable.com
@@ -6573,6 +6572,7 @@ dns02.enginyring.com
 dns03.almir1904.eu
 dns1-secure.wifire.it
 dns1.13evl.com
+dns1.adblox.net
 dns1.api110.com
 dns1.blackrandcrf.ru
 dns1.conne.net
@@ -6961,7 +6961,6 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
-doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -8709,7 +8708,6 @@ freecityvpn.com
 freeconnect.link
 freeconnect.lol
 freediddy.buzz.cdn.cloudflare.net
-freedih.bostoncareercounselor.com
 freednet.org
 freedns.controld.com
 freedom.mydns.network
@@ -10009,6 +10007,7 @@ hidethis.app
 hidethis.fun
 hidethisip.net
 hidevpn.help
+hidevpn.info
 hideway.eu
 hideweb.org
 hidexc.org
@@ -10328,7 +10327,6 @@ hotspotshield.com
 hotspotvpn.com
 hotstarproxy.com
 hotterthenmay8th.centromariapolis.cl
-hotvpn.help
 hours.newlifesanctuarychurch.com
 house-hunters.epusara.com
 houses.epusara.com
@@ -11865,7 +11863,6 @@ kuailian-wp.com
 kuailian-zo.com
 kuailian.cc
 kuailian.dev
-kuailian.im
 kuailian.info
 kuailian.io
 kuailian.ooo
@@ -11881,6 +11878,7 @@ kuailianccn.com.cn
 kuailianfast.com
 kuailiangf.com
 kuailiangw.cyou
+kuailianivpn.com
 kuailianjiasu.com
 kuailianlets.com
 kuailianletsvpn.com
@@ -12092,6 +12090,7 @@ learnaboutbillclinton.scrapitsoftware.com
 learnabouthardadvanced.imaginelearningmath.com
 learnaboutpotatoes.imaginelearningmath.com
 learnagriculture.danfarm.ru
+learnatschool.study
 learnbiology.quest
 learnbiologyquiz.win
 learnbla.org
@@ -12192,7 +12191,6 @@ lessonbay.s3.us-east-1.amazonaws.com
 lessonpadweb.s3.amazonaws.com
 lessonpadweb.s3.dualstack.us-east-1.amazonaws.com
 lessonpadweb.s3.us-east-1.amazonaws.com
-lesuo.top
 let-us-have-our-phones-out-of-class.nichesite.org
 let.ng1.uk
 letlab.online
@@ -12442,7 +12440,6 @@ login.911s5.net
 login.ag-l.net
 login.algebraxyz.com
 login.bestprograms4kids.com.au
-login.bostoncareercounselor.com
 login.cmnjl.com
 login.computers-science.online
 login.googlesclassroom.gq
@@ -12842,7 +12839,6 @@ mathisfun.lol
 mathisgreataf.s3.amazonaws.com
 mathisgreataf.s3.dualstack.us-east-1.amazonaws.com
 mathisgreataf.s3.us-east-1.amazonaws.com
-mathisl.ife.bostoncareercounselor.com
 mathissofun.us.to
 mathisveryfun.theworkpc.com
 mathland.wiki
@@ -13397,7 +13393,6 @@ my9f7732e9a.webhop.me
 myadg.ru
 myagh.claptrap.me
 myapps.classlink.trelease.net
-myatris.sbs
 myau-vpn.online
 mycactus.duckdns.org
 mycat-a93ea.firebaseapp.com
@@ -14033,7 +14028,6 @@ novayjr9g.info
 novogames.twilightparadox.com
 novproxy.com
 nowcache.com
-nowgg.cfd
 nowgg.co
 nowhiteflags.xyz
 nowvpn.pro
@@ -14257,6 +14251,7 @@ omorkovka.ru
 omqpguha.com
 onards.am
 onconnect.info
+ondevicevpn.xyz
 one.one.one.one
 onecat.cloud
 onecat01-ltya8xek.top
@@ -14658,6 +14653,7 @@ peeloffyour.skin
 peer2profit.global
 peer2profit.in
 peets.pro
+peiqiangw.com
 peiqianjc.com
 pendrawer.com
 penetrator.shurakenas.ru
@@ -15361,6 +15357,7 @@ proxyrack.com
 proxyrepublic.com
 proxyrise.com
 proxyrola.learntechnologyapp.com
+proxyrooms.com
 proxyroxy.net
 proxys.io
 proxysan.info
@@ -16358,7 +16355,6 @@ sbknvp.xyz
 sbrce1ah.com
 sc-aff.cc
 sc-dessmann.com
-sc.ienceislife.bostoncareercounselor.com
 sc2build.ru
 scandiums.org
 scanner.larp.ccwu.cc
@@ -16385,7 +16381,6 @@ school-sum23.bridgeportmath.org
 school-tt.contratoslab.cl
 school-websites.us
 school.agreca.com.ar
-school.bostoncareercounselor.com
 school.gressvikbmx.no
 school.metropolitanstaffingsolutions.com
 school.notariamelipilla.cl
@@ -19730,6 +19725,7 @@ vpni.lol
 vpnid.lol
 vpnifyapp.com
 vpnifyultra.xyz
+vpnimus.com
 vpnincloud.com
 vpnindex.net
 vpnindia.help
@@ -19882,6 +19878,7 @@ vpnunlimited.help
 vpnunlimitedapp.com
 vpnuse.com
 vpnv.cc
+vpnv2ray.com
 vpnv6.com
 vpnventure.xyz
 vpnvip.com
